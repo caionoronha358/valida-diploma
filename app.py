@@ -182,7 +182,10 @@ HTML_TEMPLATE = """
 @app.route('/verificar')
 def verificar():
     protocolo = request.args.get('protocolo', '').strip()
-    data_consulta = datetime.now().strftime('%d/%m/%Y às %H:%M')
+    import pytz
+    fuso_brasil = pytz.timezone('America/Bahia')
+    agora = datetime.now(fuso_brasil)
+    data_consulta = agora.strftime('%d/%m/%Y às %H:%M')
     
     if not protocolo:
         return render_template_string(HTML_TEMPLATE, 
