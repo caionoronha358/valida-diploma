@@ -61,7 +61,6 @@ HTML_TEMPLATE = """
     <div class="container">
         <div class="header">
             <div class="brasao">🎓</div>
-            <h1>CENTRO EDUCACIONAL EDGARD SANTOS</h1>
             <h2>Sistema de Validação de Diplomas e Certificados</h2>
             <div class="sub">Portal Oficial de Autenticidade Documental</div>
         </div>
